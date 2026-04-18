@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pdfplumber
+sentence-transformers
+chromadb
+edge-tts
+faster-whisper
+google-generativeai
+python-dotenv
+mediapipe
+opencv-python-headless
+librosa
+soundfile
+torchaudio
